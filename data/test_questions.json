@@ -1,0 +1,119 @@
+[
+  {
+    "id": "Q01",
+    "subject": "DAA",
+    "question": "How do asymptotic notations describe algorithm efficiency as input size grows?",
+    "expected_document": "DAA-Assignment.pdf",
+    "relevant_pages": [
+      1,
+      2
+    ],
+    "reference_answer": "Big-O gives an asymptotic upper bound, Big-Omega a lower bound, and Theta a tight bound; these describe growth in time or space complexity independently of hardware.",
+    "question_type": "semantic"
+  },
+  {
+    "id": "Q02",
+    "subject": "DAA",
+    "question": "What is the worst-case time complexity of checking whether a number is prime using the supplied IsPrime algorithm?",
+    "expected_document": "DAA-Assignment.pdf",
+    "relevant_pages": [
+      3,
+      4
+    ],
+    "reference_answer": "The algorithm checks divisors up to the square root of n; its worst-case running time is O(sqrt(n)).",
+    "question_type": "technical"
+  },
+  {
+    "id": "Q03",
+    "subject": "DAA",
+    "question": "Why can choosing the first element as a pivot make Quicksort take quadratic time?",
+    "expected_document": "DAA-Assignment.pdf",
+    "relevant_pages": [
+      7,
+      8
+    ],
+    "reference_answer": "When the pivot repeatedly produces extremely unbalanced partitions of sizes 0 and n-1, the recurrence is T(n)=T(n-1)+Theta(n), giving O(n^2) worst-case time.",
+    "question_type": "semantic"
+  },
+  {
+    "id": "Q04",
+    "subject": "DAA",
+    "question": "What total weight does Prim’s algorithm obtain for the minimum spanning tree in the assignment graph?",
+    "expected_document": "DAA-Assignment.pdf",
+    "relevant_pages": [
+      13,
+      14
+    ],
+    "reference_answer": "The final minimum spanning tree includes 7 edges and has a total weight of 145.",
+    "question_type": "fact"
+  },
+  {
+    "id": "Q05",
+    "subject": "DAA",
+    "question": "In the provided Dijkstra example, which vertex is unreachable from source vertex 1?",
+    "expected_document": "DAA-Assignment.pdf",
+    "relevant_pages": [
+      15
+    ],
+    "reference_answer": "Vertex 6 is unreachable from vertex 1 (distance infinity).",
+    "question_type": "fact"
+  },
+  {
+    "id": "Q06",
+    "subject": "Java",
+    "question": "What should a beginner cover in the first week of the Java backend roadmap?",
+    "expected_document": "document.pdf",
+    "relevant_pages": [
+      3
+    ],
+    "reference_answer": "Week 1 covers Java syntax, variables, data types, operators, control flow, arrays, strings, methods, and setup with JDK and IntelliJ IDEA.",
+    "question_type": "semantic"
+  },
+  {
+    "id": "Q07",
+    "subject": "Java",
+    "question": "During which weeks does the roadmap introduce Spring Boot and REST API development?",
+    "expected_document": "document.pdf",
+    "relevant_pages": [
+      5
+    ],
+    "reference_answer": "Week 10 covers Spring Boot basics; Week 11 covers building REST APIs.",
+    "question_type": "fact"
+  },
+  {
+    "id": "Q08",
+    "subject": "Java",
+    "question": "Which four portfolio projects does the roadmap recommend for job interviews?",
+    "expected_document": "document.pdf",
+    "relevant_pages": [
+      9
+    ],
+    "reference_answer": "Task Management REST API; Secure Auth-backed Blog/E-commerce API; Order + Notification Microservices; Capstone: Deployed Full Backend System.",
+    "question_type": "enumeration"
+  },
+  {
+    "id": "Q09",
+    "subject": "UHV",
+    "question": "Why are values and practical skills both necessary to achieve human aspirations?",
+    "expected_document": "UHV (Unit 1).pdf",
+    "relevant_pages": [
+      1,
+      3,
+      4
+    ],
+    "reference_answer": "Values help identify appropriate goals and provide direction; skills are the means of turning goals into action. Both are complementary.",
+    "question_type": "semantic"
+  },
+  {
+    "id": "Q10",
+    "subject": "UHV",
+    "question": "According to the UHV document, how is prosperity different from wealth, and what two things are required for prosperity?",
+    "expected_document": "UHV (Unit 1).pdf",
+    "relevant_pages": [
+      14,
+      15
+    ],
+    "reference_answer": "Wealth refers to money/material facilities, whereas prosperity is a feeling of having enough or more than required. It requires identifying the required quantity of facilities and ensuring availability/production of more than required.",
+    "question_type": "multi_part"
+  }
+]
